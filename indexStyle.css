@@ -146,42 +146,68 @@ h3 {
   animation: fadeUp 0.9s ease-out forwards;
   animation-delay: 1s;
 }
-#explore,
-#startJourney {
-  margin: 20px;
-  padding: 15px 20px;
-  border-radius: 20px;
-  border: none;
-  transition: transform 0.3s ease;
+/* =================================
+   EXPLORE SKILLS & JOIN SKILLS BUTTONS
+   ================================= */
+
+/* Buttons container */
+.Head-Buttons {
   display: flex;
-  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+/* Common styling for both buttons */
+.explore,
+.startJourney {
+  padding: 15px 25px;
+  margin: 0;
+  border-radius: 20px;
+  font-size: 17px;
+  font-weight: 600;
+  font-family: "Manrope", sans-serif;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
   opacity: 0;
   animation: fadeUp 0.9s ease-out forwards;
   animation-delay: 1.2s;
 }
 
-#explore {
+/* Explore Skills button */
+.explore {
   background-color: #5e44bc;
-  color: #fff;
-}
-#explore:hover {
-  background-color: #4a3694;
-}
-#explore:hover,
-#startJourney:hover {
-  transform: scale(1) translateY(-3px);
-  box-shadow: 4px 4px 10px #aa9ae3;
-  cursor: pointer;
+  color: #ffffff;
+  border: 2px solid #5e44bc;
 }
 
-#startJourney:hover {
-  background-color: #fff;
+.explore:hover {
+  background-color: #4a3694;
+  border-color: #4a3694;
+  transform: translateY(-3px);
+  box-shadow: 4px 4px 10px #aa9ae3;
 }
-.inner-btn-div {
-  display: flex;
-}
-#startJourney {
+
+/* Start Your Journey button */
+.startJourney {
+  background-color: transparent;
+  color: #5e44bc;
   border: 2px solid #5e44bc;
+}
+
+.startJourney:hover {
+  background-color: #f0eaf7;
+  color: #4a3694;
+  border-color: #4a3694;
+  transform: translateY(-3px);
+  box-shadow: 4px 4px 10px #aa9ae3;
+}
+.explore:focus-visible {
+  outline: 3px solid #aa9ae3;
+  outline-offset: 4px;
 }
 
 .inspo {
@@ -380,9 +406,6 @@ h3 {
   margin-bottom: 20px;
 }
 /*Section-4*/
-/* =========================================
-   TESTIMONIAL SECTION (MATCHING YOUR SKETCH)
-   ========================================= */
 
 .Featured-Exchange {
   margin: 100px auto;
@@ -479,26 +502,10 @@ h3 {
 }
 /*Section-5*/
 .Final-CTA {
-  margin-top: 100px;
   text-align: center;
-}
-
-.Head-Buttons {
   margin-top: 60px;
-  display: flex;
-  justify-content: center;
 }
 
-.Head-Buttons button {
-  transition: transform 0.3s ease;
-}
-
-.Head-Buttons button:hover {
-  background-color: #4a3694;
-  transform: scale(1) translateY(-3px);
-  box-shadow: 4px 4px 10px #aa9ae3;
-  cursor: pointer;
-}
 /*Footer*/
 .Footer {
   background-color: #51408e;
@@ -534,4 +541,20 @@ h3 {
     opacity: 1;
     transform: translateY(0);
   }
+}
+
+/* Keep Start Your Journey button transparent on hover */
+button.startJourney,
+button.startJourney:hover,
+button.startJourney:focus {
+  background-color: transparent !important;
+  color: #5e44bc;
+  border: 2px solid #5e44bc;
+}
+
+button.startJourney:hover {
+  color: #4a3694;
+  border-color: #4a3694;
+  transform: translateY(-3px);
+  box-shadow: 4px 4px 10px #aa9ae3;
 }
