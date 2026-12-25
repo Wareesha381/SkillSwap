@@ -28,9 +28,6 @@ h3 {
   color: #2b1c64;
 }
 
-/* =========================================
-   NAVIGATION
-   ========================================= */
 .Nav-Bar {
   display: flex;
   align-items: center;
@@ -119,9 +116,6 @@ h3 {
   box-shadow: 4px 4px 10px #aa9ae3;
 }
 
-/* =========================================
-   PAGE HEADER
-   ========================================= */
 .page-header {
   text-align: center;
   background-color: #f0eaf7;
@@ -142,9 +136,6 @@ h3 {
   margin: 0 auto;
 }
 
-/* =========================================
-   SEARCH BAR & CATEGORIES
-   ========================================= */
 .search-bar {
   text-align: center;
   background-color: #ffffff;
