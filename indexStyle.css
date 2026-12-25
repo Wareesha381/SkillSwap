@@ -427,6 +427,13 @@ h3 {
   max-width: 600px;
   padding: 30px;
   box-shadow: 0 10px 30px rgba(94, 68, 188, 0.08);
+  transition:
+    box-shadow,
+    border 0.2s ease-in-out;
+}
+.sketch-card:hover {
+  box-shadow: 0 4px 30px #312071;
+  border: 2px solid#554982;
 }
 
 /* 1. The Header (Picture + Name side-by-side) */
