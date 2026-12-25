@@ -60,6 +60,10 @@ body {
   transition: width 0.3s ease;
 }
 
+.Nav-Bar-Links a[aria-current="page"] {
+  color: #553baf;
+  font-weight: bold;
+}
 .Nav-Bar-Links a:hover::after {
   width: 100%;
 }

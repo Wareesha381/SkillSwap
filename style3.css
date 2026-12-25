@@ -54,6 +54,10 @@ body {
   white-space: nowrap;
 }
 
+.Nav-Bar-Links a[aria-current="page"] {
+  color: #553baf;
+  font-weight: bold;
+}
 .Nav-Bar-Links a::after {
   content: "";
   position: absolute;

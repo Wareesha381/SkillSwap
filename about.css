@@ -36,6 +36,11 @@ body {
   justify-content: space-between;
 }
 
+.Nav-Bar-Links a[aria-current="page"] {
+  color: #553baf;
+  font-weight: bold;
+}
+
 .Nav-Bar > div {
   display: flex;
   justify-content: space-between;
