@@ -1,12 +1,29 @@
 document.addEventListener("DOMContentLoaded",()=>{
     let details=[]
     const error=document.querySelector(".already-exists")
+    let offerSkillsByUse=[];
+        let offerSkillsToLearn=[];
+
     restoringFromLocalStorage(details)
-    
+
+    document.querySelectorAll('input[name="skills"]').forEach((checkbox) => {
+      
+       checkbox.addEventListener("change",  ()=>{
+        offerSkillsByUse=offerSkills()
+
+      });
+      });
+
+       document.querySelectorAll('input[name="learn"]').forEach((checkbox) => {
+        checkbox.addEventListener("change", ()=>{
+          offerSkillsToLearn=learnSkill()
+        });
+      });
+
     document.querySelector(".secondary-button").addEventListener("click",()=>{
                 error.innerHTML=""
            })
-           
+
     document.querySelector(".primary-button").addEventListener("click",(e)=>{
              e.preventDefault(); 
 
@@ -26,8 +43,11 @@ document.addEventListener("DOMContentLoaded",()=>{
     
         error.innerHTML=""
 
-       storingSucessfulUserDetails(fullname,email,age,usercountry,details);
-    
+               const add_interest= additionalInterest();
+  const interest=document.getElementById("additionalInterests")
+interest.value="";
+       storingSucessfulUserDetails(fullname,email,age,usercountry,details,offerSkillsByUse,offerSkillsToLearn,add_interest);
+      
     });
 
 })
@@ -52,7 +72,7 @@ const existingUser=(details,error,email)=>{
   for(let users of details){
           let objects=users;
           if(objects.Email===email){
-            error.innerHTML="User already Exists"
+            error.innerHTML="User already exists"
             error.style.color="Red"
             found=true;
 
@@ -62,14 +82,17 @@ const existingUser=(details,error,email)=>{
     return found
 } 
 
-const storingSucessfulUserDetails=(fullname,email,age,usercountry,details)=>{
+const storingSucessfulUserDetails=(fullname,email,age,usercountry,details,offerSkillsByUse,offerSkillsToLearn,add_interest)=>{
 
   const userData={
         id:"user_"+Date.now().toString(36)+(Math.random()*90000000).toString(36),
         name:fullname,
         Email:email,
         userage:age,
-        country:usercountry
+        country:usercountry,
+        OfferSkills:offerSkillsByUse,
+        LearnSkills:offerSkillsToLearn,
+        additionalInterest:add_interest
        }
 
        const key=(Math.random()*10).toString(36)
@@ -80,4 +103,51 @@ const storingSucessfulUserDetails=(fullname,email,age,usercountry,details)=>{
        document.getElementById("email").value =""
        document.getElementById("ageGroup").value=""
        document.getElementById("country").value=""
+}
+
+const offerSkills = () => {
+  const element = document.querySelector(".Selected-Skills-offer");
+  const offers = document.querySelectorAll('input[name="skills"]:checked');
+
+  let offerSkillsTotal=[]
+
+  element.innerHTML = "";
+  let i=0;
+
+  for (let item of offers) {
+    const innerSpans = document.createElement("span");
+    innerSpans.textContent = item.value;
+    element.append(innerSpans);
+    offerSkillsTotal[i]=item.value
+    i++
+  }
+  return offerSkillsTotal;
+};
+
+const learnSkill=()=>{
+  const element = document.querySelector(".Selected-Skills-Learn");
+  const offers = document.querySelectorAll('input[name="learn"]:checked');
+
+  let offerSkillsTotal=[]
+
+  
+
+  element.innerHTML = "";
+  let i=0;
+  
+  for (let item of offers) {
+    const innerSpans = document.createElement("span");
+    innerSpans.textContent = item.value;
+    element.append(innerSpans);
+    offerSkillsTotal[i]=item.value
+    i++
+  }
+  return offerSkillsTotal;
+};
+
+
+const additionalInterest=()=>{
+  
+  const interest=document.getElementById("additionalInterests").value.trim()
+  return interest
 }

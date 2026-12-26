@@ -275,6 +275,10 @@ option:hover {
 #ageGroup {
   font-size: 13px;
 }
+.Selected-Skills-offer span,
+.Selected-Skills-Learn span {
+  margin-right: 5px;
+}
 /*Section-3*/
 .chip-text {
   padding: 10px;
