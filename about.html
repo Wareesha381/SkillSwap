@@ -31,13 +31,10 @@
           <a href="#about" aria-current="page">About</a>
         </div>
         <div>
-          <button type="button" class="Get Started">Get Started</button>
+          <button type="button" class="Get-Started">Get Started</button>
         </div>
       </nav>
  <main>
-
-        
-<main>
 
     <!-- About Section -->
     <section class="about-section" id="about">
@@ -121,7 +118,7 @@
             Fill out the form below.
         </p>
 
-        <form class="contact-form">
+        <form class="contact-form" id="contactForm">
 
             <label for="name">Full Name:</label>
             <input type="text" id="name" name="name"
@@ -154,6 +151,8 @@
 
             <button type="submit">Submit Message</button>
 
+            <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+
         </form>
 
         <p>
@@ -178,5 +177,6 @@
     </footer>
     <script src="./Scripts/GetStarted.js"></script>
 
+    <script src="./Scripts/about.js"></script>
 </body>
 </html>

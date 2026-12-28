@@ -349,6 +349,28 @@ h3 {
   box-shadow: 4px 4px 10px #aa9ae3;
 }
 
+/* Form submission status message */
+.form-status {
+  margin-top: 15px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  display: none;
+}
+
+.form-status.success {
+  display: block;
+  background-color: #e6f4ea;
+  color: #1e7e34;
+  border-left: 4px solid #1e7e34;
+}
+
+.form-status.error {
+  display: block;
+  background-color: #fdecea;
+  color: #c0392b;
+  border-left: 4px solid #c0392b;
+}
 /*Footer*/
 .Footer {
   background-color: #51408e;

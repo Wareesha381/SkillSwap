@@ -55,21 +55,21 @@
     <section class="search-bar">
       <h2>Search and Browse</h2>
       <div class="search-input-group">
-        <input type="text" placeholder="Search for skills..." />
-        <button type="button">Search</button>
+        <input type="text" id="searchInput" placeholder="Search for skills..." />
+        <button type="button" id="searchButton">Search</button>
       </div>
 
       <div class="categories">
         <h3>Browse by Category</h3>
-        <div class="category-buttons">
-          <button type="button">All Skills</button>
-          <button type="button">Technology</button>
-          <button type="button">Languages</button>
-          <button type="button">Art & Design</button>
-          <button type="button">Photography & Video</button>
-          <button type="button">Business & Productivity</button>
-          <button type="button">Creative Hobbies</button>
-          <button type="button">Fitness & Lifestyle</button>
+        <div class="category-buttons" id="categoryButtons">
+          <button type="button" data-category="all">All Skills</button>
+          <button type="button" data-category="technology">Technology</button>
+          <button type="button" data-category="languages">Languages</button>
+          <button type="button" data-category="design">Art & Design</button>
+          <button type="button" data-category="photography">Photography & Video</button>
+          <button type="button" data-category="business">Business & Productivity</button>
+          <button type="button" data-category="hobbies">Creative Hobbies</button>
+          <button type="button" data-category="fitness">Fitness & Lifestyle</button>
         </div>
       </div>
       <p>
@@ -90,10 +90,10 @@
     </section>
 
     <!-- Sample Listings -->
-    <section class="Sample-listings">
+    <section class="Sample-listings" id="sampleListings">
       <h2>Explore Available Skills</h2>
 
-      <div class="list-card">
+      <div class="list-card" data-category="technology">
         <h3>Beginner Web Development</h3>
         <p><strong>Offered:</strong> HTML and CSS fundamentals.</p>
         <p><strong>Wanted:</strong> Graphic design basics.</p>
@@ -108,7 +108,7 @@
         </p>
       </div>
 
-      <div class="list-card">
+      <div class="list-card" data-category="business">
         <h3>Spreadsheet Fundamentals</h3>
         <p>
           <strong>Offered:</strong> Spreadsheet organization and basic formulas.
@@ -125,7 +125,7 @@
         </p>
       </div>
 
-      <div class="list-card">
+      <div class="list-card" data-category="languages">
         <h3>Conversational English Practice</h3>
         <p><strong>Offered:</strong> Conversational English practice.</p>
         <p><strong>Wanted:</strong> Beginner Spanish.</p>
@@ -140,7 +140,7 @@
         </p>
       </div>
 
-      <div class="list-card">
+      <div class="list-card" data-category="business">
         <h3>Public Speaking Basics</h3>
         <p>
           <strong>Offered:</strong> Presentation practice and speaking
@@ -155,7 +155,7 @@
         </p>
       </div>
 
-      <div class="list-card">
+      <div class="list-card" data-category="design">
         <h3>Poster and Social Media Design</h3>
         <p><strong>Offered:</strong> Basic graphic design and layout.</p>
         <p><strong>Wanted:</strong> Photography fundamentals.</p>
@@ -170,7 +170,7 @@
         </p>
       </div>
 
-      <div class="list-card">
+      <div class="list-card" data-category="hobbies">
         <h3>Creative Writing</h3>
         <p>
           <strong>Offered:</strong> Story ideas, structure and writing practice.
@@ -184,7 +184,7 @@
         </p>
       </div>
 
-      <div class="list-card">
+      <div class="list-card" data-category="business">
         <h3>Presentation Design</h3>
         <p>
           <strong>Offered:</strong> Slide organization and visual presentation.
@@ -201,7 +201,7 @@
         </p>
       </div>
 
-      <div class="list-card">
+      <div class="list-card" data-category="photography">
         <h3>Beginner Video Editing</h3>
         <p><strong>Offered:</strong> Basic editing and video sequencing.</p>
         <p><strong>Wanted:</strong> Web design fundamentals.</p>
@@ -222,7 +222,7 @@
       </p>
       <div class="closing-buttons">
         <a href="JoinSkillSwap.html" class="btn-primary">Join SkillSwap</a>
-        <a href="how-it-works.html" class="btn-secondary"
+        <a href="./HowItWorks.html" class="btn-secondary"
           >Learn How SkillSwap Works</a
         >
       </div>
@@ -240,5 +240,6 @@
       <p>&copy; 2026 SkillSwap. All rights reserved.</p>
     </footer>
     <script src="./Scripts/GetStarted.js"></script>
+    <script src="./Scripts/explore.js"></script>
   </body>
 </html>

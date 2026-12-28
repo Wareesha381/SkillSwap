@@ -243,6 +243,28 @@ h3 {
   color: #555;
 }
 
+/* No results message */
+.no-results {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 40px 20px;
+  color: #666;
+  font-style: italic;
+  background-color: #f0eaf7;
+  border-radius: 15px;
+}
+
+/* Active category button */
+.category-buttons button.active {
+  background-color: #553baf;
+  color: #fff;
+  border-color: #553baf;
+}
+
+/* Hidden card for filtering */
+.list-card.hidden {
+  display: none;
+}
 /* =========================================
    SAMPLE LISTINGS (Grid)
    ========================================= */

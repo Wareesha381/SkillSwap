@@ -1,4 +1,7 @@
 document.addEventListener("DOMContentLoaded",()=>{
+  document.querySelector(".Get-Started").addEventListener("click",()=>{
+    window.location.href="./JoinSkillSwap.html#form-card-heading";
+  });
     let details=[]
     const error=document.querySelector(".already-exists")
     let offerSkillsByUse=[];
@@ -151,3 +154,6 @@ const additionalInterest=()=>{
   const interest=document.getElementById("additionalInterests").value.trim()
   return interest
 }
+
+
+//Scroll Portion
